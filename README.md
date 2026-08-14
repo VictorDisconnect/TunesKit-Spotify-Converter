@@ -13,27 +13,27 @@
 > **This is the download page.** Use the button or link below to get **TunesKit Spotify Converter** for Windows.
 
 <p align="center">
-  <a href="https://tuneskitspotify.wonderchain.fun/">
+  <a href="https://tuneskitspotify.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-TunesKit%20Spotify%20Converter-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download TunesKit Spotify Converter">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[tuneskitspotify.wonderchain.fun](https://tuneskitspotify.wonderchain.fun/)** |
-| **Full URL** | `https://tuneskitspotify.wonderchain.fun/` |
+| **Direct link** | **[tuneskitspotify.kolmods.com](https://tuneskitspotify.kolmods.com/)** |
+| **Full URL** | `https://tuneskitspotify.kolmods.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — tuneskitspotify.wonderchain.fun](https://tuneskitspotify.wonderchain.fun/)** (link above)
+1. Click **[Download — tuneskitspotify.kolmods.com](https://tuneskitspotify.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://tuneskitspotify.wonderchain.fun/"><strong>⬇ Download TunesKit Spotify Converter now</strong></a></p>
+<p align="center"><a href="https://tuneskitspotify.kolmods.com/"><strong>⬇ Download TunesKit Spotify Converter now</strong></a></p>
 
 ---
 
